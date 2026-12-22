@@ -16,6 +16,9 @@ Gosto muito da área de **inteligência artificial** e **desenvolvimento**. Aqui
 
 | Projeto | O que você encontra |
 | --- | --- |
+| [Megazord AI](https://github.com/samuell19/megazord-ai) | Plataforma de agentes de IA personalizáveis com modelos via OpenRouter. |
+| [Contextus](https://github.com/samuell19/contextus) | Experimentos de RAG para avaliar memória, contexto e qualidade de respostas. |
+| [Pedidos Rabbit Fila](https://github.com/samuell19/pedidos-rabbit-fila) | API de pedidos com Django REST Framework e processamento assíncrono via RabbitMQ. |
 | [Gerenciamento escolar](https://github.com/samuell19/Gerenciamento-escolar) | Sistema em Java para alunos, disciplinas, professores e boletins. |
 | [Estrutura de dados](https://github.com/samuell19/estrutura-de-dados) | Estudos de estruturas de dados em Java. |
 | [Pole Position em Assembly](https://github.com/samuell19/Pole-position-em-assembly) | Jogo Pole Position do Atari em Assembly MIPS. |
