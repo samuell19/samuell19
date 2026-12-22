@@ -9,6 +9,8 @@ Gosto muito da área de **inteligência artificial** e **desenvolvimento**. Aqui
 ## Tecnologias por aqui
 
 ![Java, Python, JavaScript, TypeScript, HTML e CSS](https://skillicons.dev/icons?i=java,python,js,ts,html,css)
+![PostgreSQL, Docker, Django e Angular](https://skillicons.dev/icons?i=postgres,docker,django,angular)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-092E20?style=for-the-badge&logo=django&logoColor=white)
 
 `Assembly`
 
