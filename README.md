@@ -2,13 +2,15 @@
 
 **Estudante de Análise e Desenvolvimento de Sistemas · IFRN**
 
-Bem-vindo ao meu espaço de projetos e estudos. Por aqui você encontra desenvolvimento de sistemas, estruturas de dados e experimentos com diferentes tecnologias.
+![Inteligência artificial e desenvolvimento](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1200&color=58A6FF&width=520&lines=Intelig%C3%AAncia+artificial;Desenvolvimento+de+sistemas)
 
----
+Gosto muito da área de **inteligência artificial** e **desenvolvimento**. Aqui compartilho projetos e estudos, de sistemas e estruturas de dados a experimentos com diferentes tecnologias.
 
 ## Tecnologias por aqui
 
-`Java` · `Python` · `JavaScript` · `TypeScript` · `HTML` · `CSS` · `Assembly`
+![Java, Python, JavaScript, TypeScript, HTML e CSS](https://skillicons.dev/icons?i=java,python,js,ts,html,css)
+
+`Assembly`
 
 ## Projetos em destaque
 
