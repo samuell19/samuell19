@@ -14,14 +14,14 @@ Gosto muito da área de **inteligência artificial** e **desenvolvimento**. Aqui
 
 ## Projetos em destaque
 
-| Projeto | O que você encontra |
-| --- | --- |
-| [Megazord AI](https://github.com/samuell19/megazord-ai) | Plataforma de agentes de IA personalizáveis com modelos via OpenRouter. |
-| [Contextus](https://github.com/samuell19/contextus) | Experimentos de RAG para avaliar memória, contexto e qualidade de respostas. |
-| [Pedidos Rabbit Fila](https://github.com/samuell19/pedidos-rabbit-fila) | API de pedidos com Django REST Framework e processamento assíncrono via RabbitMQ. |
-| [Gerenciamento escolar](https://github.com/samuell19/Gerenciamento-escolar) | Sistema em Java para alunos, disciplinas, professores e boletins. |
-| [Estrutura de dados](https://github.com/samuell19/estrutura-de-dados) | Estudos de estruturas de dados em Java. |
-| [Pole Position em Assembly](https://github.com/samuell19/Pole-position-em-assembly) | Jogo Pole Position do Atari em Assembly MIPS. |
-| [Projeto Django](https://github.com/samuell19/projeto-django) | Projeto em Python com Django. |
+| Projeto | O que você encontra | Stack |
+| --- | --- | --- |
+| [Megazord AI](https://github.com/samuell19/megazord-ai) | Plataforma de agentes de IA personalizáveis com modelos via OpenRouter. | <img src="https://skillicons.dev/icons?i=angular,ts,nodejs,express,postgres" height="24" alt="Angular, TypeScript, Node.js, Express e PostgreSQL"><br>Angular · TypeScript · Node.js · Express · PostgreSQL |
+| [Contextus](https://github.com/samuell19/contextus) | Experimentos de RAG para avaliar memória, contexto e qualidade de respostas. | <img src="https://skillicons.dev/icons?i=angular,ts,nodejs,express,postgres,docker" height="24" alt="Angular, TypeScript, Node.js, Express, PostgreSQL e Docker"> ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)<br>Angular · TypeScript · Node.js · Express · PostgreSQL · Docker · LangChain |
+| [Pedidos Rabbit Fila](https://github.com/samuell19/pedidos-rabbit-fila) | API de pedidos com Django REST Framework e processamento assíncrono via RabbitMQ. | <img src="https://skillicons.dev/icons?i=python,django" height="24" alt="Python e Django"> ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)<br>Python · Django REST Framework · RabbitMQ |
+| [Gerenciamento escolar](https://github.com/samuell19/Gerenciamento-escolar) | Sistema em Java para alunos, disciplinas, professores e boletins. | <img src="https://skillicons.dev/icons?i=java" height="24" alt="Java"><br>Java |
+| [Estrutura de dados](https://github.com/samuell19/estrutura-de-dados) | Estudos de estruturas de dados em Java. | <img src="https://skillicons.dev/icons?i=java" height="24" alt="Java"><br>Java |
+| [Pole Position em Assembly](https://github.com/samuell19/Pole-position-em-assembly) | Jogo Pole Position do Atari em Assembly MIPS. | 🖥️ MIPS Assembly |
+| [Projeto Django](https://github.com/samuell19/projeto-django) | Projeto em Python com Django. | <img src="https://skillicons.dev/icons?i=python,django" height="24" alt="Python e Django"><br>Python · Django |
 
 [Ver todos os repositórios →](https://github.com/samuell19?tab=repositories)
