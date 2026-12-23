@@ -10,8 +10,7 @@ Gosto muito de desenvolver e tenho grande interesse em **inteligência artificia
 
 ![Java, Python, JavaScript, TypeScript, HTML e CSS](https://skillicons.dev/icons?i=java,python,js,ts,html,css)
 ![PostgreSQL, Docker, Django e Angular](https://skillicons.dev/icons?i=postgres,docker,django,angular)
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-092E20?style=for-the-badge&logo=django&logoColor=white)
+<img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/langchain-dark.svg" alt="LangChain" width="48" height="48"> <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/djangorestframework-dark.svg" alt="Django REST Framework" width="48" height="48">
 
 `Assembly`
 
